@@ -1,0 +1,1 @@
+If you ever wanted to have true old-school Castlevania's main music tone, then here it is. Just one single square oscillator with enough polyphonic capacity to tackle the wildest Fugues from J.S. Bach. You're welcome.
