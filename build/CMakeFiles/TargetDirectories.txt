@@ -1,0 +1,3 @@
+/home/jane/8-bit-church-organ/build/CMakeFiles/8-bit-church-organ.dir
+/home/jane/8-bit-church-organ/build/CMakeFiles/edit_cache.dir
+/home/jane/8-bit-church-organ/build/CMakeFiles/rebuild_cache.dir

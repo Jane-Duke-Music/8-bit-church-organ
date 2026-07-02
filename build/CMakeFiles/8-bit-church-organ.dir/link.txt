@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/8-bit-church-organ.dir/link.d "CMakeFiles/8-bit-church-organ.dir/main.cpp.o" -o 8-bit-church-organ  /usr/lib/libportaudio.so /usr/lib/libasound.so -lm /usr/lib/libpthread.a /usr/lib/librtmidi.so

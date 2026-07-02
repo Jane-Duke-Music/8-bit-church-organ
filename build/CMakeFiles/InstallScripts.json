@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jane/8-bit-church-organ/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
